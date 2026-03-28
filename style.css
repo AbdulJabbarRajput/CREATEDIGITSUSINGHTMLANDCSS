@@ -1,0 +1,94 @@
+/* Base style for visibility - adjust as needed */
+/* div[class^="num"] {
+  width: 100px;
+  height: 100px;
+  margin: 10px;
+  display: inline-block;
+  border: 2px solid transparent; /* Keeps size stable */
+/* } */
+
+/* Single Sides */
+/* .num1 { border-right: 2px solid black; }  1 (Right) */
+/* .num2 { border-bottom: 2px solid black; } 2 (Bottom) */
+/* .num4 { border-left: 2px solid black; }   4 (Left) */
+/* .num8 { border-top: 2px solid black; }    8 (Top) */
+
+/* Combinations (Sum of the numbers above) */
+/* .num3 { border-right: 2px solid black; border-bottom: 2px solid black; } /* 1+2 (Right + Bottom) */
+/* .num5 { border-right: 2px solid black; border-left: 2px solid black; }   /* 1+4 (Right + Left) */
+/* .num6 { border-bottom: 2px solid black; border-left: 2px solid black; }  /* 2+4 (Bottom + Left) */
+/* .num7 { border-right: 2px solid black; border-bottom: 2px solid black; border-left: 2px solid black; } 1+2+4 */
+/* .num9 { border-top: 2px solid black; border-right: 2px solid black; }    8+1 (Top + Right) */
+/* .num10 { border-top: 2px solid black; border-bottom: 2px solid black; }  8+2 (Top + Bottom) */ */ */ */ */
+/* .div  */
+/* { */
+  /* display: block; */
+  /* flex-direction: row; */
+  /* width: 50px; }
+div.num1 {border-right: 2px solid black ;} */
+/* This makes the divs visible and gives them a shape */
+
+/* Add a container to hold the two parts of the digit */
+.digit-container {
+    display: flex;
+    flex-direction: column; /* Stacks the two divs vertically */
+    width: 60px;
+    margin: 10px;
+    float: left;
+}
+
+
+div[class^="num"] {
+    width: 60px;
+    height: 60px;
+    margin: 5px;
+    display: inline-block;
+    border: 5px solid transparent; /* Keeps the size consistent */
+    box-sizing: border-box;        /* Ensures borders stay inside the 60px */
+    background-color: #f9f9f9;    /* Light background to see the box */
+}
+
+/* 1: Right only (as requested) */
+.num1 { border-right-color: black; }
+
+/* 2: Left only */
+.num2 { border-left-color: black; }
+
+/* 3: Top only */
+.num3 { border-top-color: black; }
+
+/* 4: Bottom only */
+.num4 { border-bottom-color: black; }
+
+/* 5: Top and Right (Corner) */
+.num5 { 
+    border-top-color: black; 
+    border-right-color: black; 
+}
+
+/* 6: Top and Left (Corner) */
+.num6 { 
+    border-top-color: black; 
+    border-left-color: black; 
+}
+
+/* 7: Bottom and Right (Corner) */
+.num7 { 
+    border-bottom-color: black; 
+    border-right-color: black; 
+}
+
+/* 8: Bottom and Left (Corner) */
+.num8 { 
+    border-bottom-color: black; 
+    border-left-color: black; 
+}
+
+/* 9: Left and Right (Parallel) */
+.num9 { 
+    border-left-color: black; 
+    border-right-color: black; 
+}
+
+/* 10: All sides (Box) */
+.num10 { border-color: black; }
